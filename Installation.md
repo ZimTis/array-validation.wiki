@@ -1,9 +1,11 @@
 # Composer
 
-# Composer
+## require the package
 
-`{
-    "require": {
-        "zimtis/Array": "*"
+    {
+        "require": {
+            "zimtis/Array": "*"
+        }
     }
-}`
+
+## use the autoloader
