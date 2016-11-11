@@ -4,10 +4,10 @@
 
     {
         "require": {
-            "zimtis/Array": "*"
+            "zimtis/arrayvalidation": "*"
         }
     }
 
 ## use the autoloader
 
-    require_once 'vendor/autoload.php'
+    require_once 'vendor/autoload.php';
