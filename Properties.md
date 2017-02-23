@@ -42,8 +42,8 @@ Booleans doesn't need properties.
 ##Array
 
 | proeprty | type | description | default | optional |
-| --- | --- | --- | --- | --- | \- | false |
-| item | array | contains a description of allowed items of the array see array in wiki |  
+| --- | --- | --- | --- | --- | 
+| item | array | contains a description of allowed items of the array see array in wiki | \- | false |
 | maxLength | integer | sets the upper border for allowed item count<br> must be bigger than minLength<br>must be bigger than 0<br>can't be used with length | \- | true |
 | minLength | integer | sets the lower border for allowed item count<br> must be smaller than maxLength<br>must be bigger or equal 0<br>can't be used with length | \- | true |
 | length | integer | sets the expected item count of the expected array<br>can't be used with minLength or maxLength<br>must be bigger than 0 | \- | true |
