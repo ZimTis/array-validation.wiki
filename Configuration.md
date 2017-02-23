@@ -1,12 +1,12 @@
 # Create Validator
-
+```
     <?php
         require_once 'vendor/autoload.php';
     
         use zimtis\arrayvalidation\Validator;
     
         $validator = new Validator;
-
+```
 # loading schema file
 
 Note, the path to the JSON file starts from the root of you project, not the location of your script.
