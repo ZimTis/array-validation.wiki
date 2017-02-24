@@ -36,8 +36,8 @@ Booleans doesn't need properties.
 
 | proeprty | type | description | default | optional |
 | --- | --- | --- | --- | --- |
-| min | integer/float | sets the lower border for the expected float<br>must be smaller than max | \- | true |
-| max | integer/float | sets the upper border for the expected float<br> must be bigger than min | \- | true |
+| min | integer/float | sets the lower border for the expected float<br>must be smaller or equal than max | \- | true |
+| max | integer/float | sets the upper border for the expected float<br> must be bigger or equal than min | \- | true |
 
 ##Array
 
