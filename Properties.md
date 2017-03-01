@@ -18,7 +18,7 @@ Every property a type can wish for.
 | trimmed | boolean | true, the expected string must be trimmed | false | true |
 | startWith | string | sets the expected first characters of the expected string | \- | true |
 | endWith | string | sets the expected last characters of the expected string| \- | true |
-| oneOf | array | sets excepted values | \- | true |
+| oneOf | string[]| sets excepted values | \- | true |
 
 **startWith** and **endWith** can't vialate the length restrictions set by **minLengt**, **maxLengt** or **length**. Also it doesn't overwrite the **trimmed** property.
 
