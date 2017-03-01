@@ -18,7 +18,7 @@ Every property a type can wish for.
 | trimmed | boolean | true, the expected string must be trimmed | false | true |
 | startWith | string | sets the expected first characters of the expected string | \- | true |
 | endWith | string | sets the expected last characters of the expected string| \- | true |
-| oneOf | string[]| sets excepted values<br> if set, it overrides every type specific property<br>must contain at least one item | \- | true |
+| oneOf | string[] | sets excepted values<br> if set, it overrides every type specific property<br>must contain at least one item | \- | true |
 
 **startWith** and **endWith** can't vialate the length restrictions set by **minLengt**, **maxLengt** or **length**. Also it doesn't overwrite the **trimmed** property.
 
@@ -28,6 +28,7 @@ Every property a type can wish for.
 | --- | --- | --- | --- | --- |
 | min | integer | sets the lower border for the expected integer<br>must be smaller than max | \- | true |
 | max | integer | sets the upper border for the expected integer<br> must be bigger than min | \- | true |
+| oneOf | integer[] | sets excepted values<br> if set, it overrides every type specific property<br>must contain at least one item | \- | true |
 
 ####Boolean
 
@@ -39,6 +40,7 @@ Booleans doesn't need properties.
 | --- | --- | --- | --- | --- |
 | min | integer/float | sets the lower border for the expected float<br>must be smaller or equal than max | \- | true |
 | max | integer/float | sets the upper border for the expected float<br> must be bigger or equal than min | \- | true |
+| oneOf | float[]| sets excepted values<br> if set, it overrides every type specific property<br>must contain at least one item | \- | true |
 
 ##Array
 
