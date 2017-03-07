@@ -3,7 +3,7 @@ Every property a type can wish for.
 
 ##universal properties
 
-| proeprty | type | description | default | optional |
+| property | type | description | default | optional |
 | --- | --- | --- | --- | --- |
 | required | boolean | if set to true, the array must have this value | false | true |
 | nullable | boolean | if set to true, this value can be null | true | true |
@@ -11,7 +11,7 @@ Every property a type can wish for.
 
 ##String
 
-| proeprty | type | description | default | optional |
+| property | type | description | default | optional |
 | --- | --- | --- | --- | --- |
 | minLength | integer | sets the minimal length of the expected string<br>can't be used with length<br>must be smaller or equal than maxLength | \- | true |
 | maxLength | integer | sets the maximal length of the expected string<br>can't be used with length<br>must be bigger or equal than minLength | \- | true |
@@ -25,7 +25,7 @@ Every property a type can wish for.
 
 ##Integer
 
-| proeprty | type | description | default | optional |
+| property | type | description | default | optional |
 | --- | --- | --- | --- | --- |
 | min | integer | sets the lower border for the expected integer<br>must be smaller than max | \- | true |
 | max | integer | sets the upper border for the expected integer<br> must be bigger than min | \- | true |
@@ -37,7 +37,7 @@ Booleans doesn't need properties.
 
 ##Float/Double
 
-| proeprty | type | description | default | optional |
+| property | type | description | default | optional |
 | --- | --- | --- | --- | --- |
 | min | integer/float | sets the lower border for the expected float<br>must be smaller or equal than max | \- | true |
 | max | integer/float | sets the upper border for the expected float<br> must be bigger or equal than min | \- | true |
@@ -45,7 +45,7 @@ Booleans doesn't need properties.
 
 ##Array
 
-| proeprty | type | description | default | optional |
+| property | type | description | default | optional |
 | --- | --- | --- | --- | --- | 
 | item | array | contains a description of allowed items of the array see array in wiki | \- | false |
 | maxLength | integer | sets the upper border for allowed item count<br> must be bigger than minLength<br>must be bigger than 0<br>can't be used with length | \- | true |
