@@ -1,0 +1,5 @@
+* [Overview](https://github.com/ZimTis/ArrayValidation/wiki)
+* [Installation](https://github.com/ZimTis/ArrayValidation/wiki/Installation)
+ * [Composer](https://github.com/ZimTis/ArrayValidation/wiki/Installation#composer)
+* [Configuration](https://github.com/ZimTis/ArrayValidation/wiki/Configuration)
+* [Properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties)
