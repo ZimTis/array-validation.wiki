@@ -3,3 +3,10 @@
  * [Composer](https://github.com/ZimTis/ArrayValidation/wiki/Installation#composer)
 * [Configuration](https://github.com/ZimTis/ArrayValidation/wiki/Configuration)
 * [Properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties)
+ * [universal properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties#universal-properties)
+ * [String](https://github.com/ZimTis/ArrayValidation/wiki/Properties#string)
+ * [Integer](https://github.com/ZimTis/ArrayValidation/wiki/Properties#integer)
+ * [Boolean](https://github.com/ZimTis/ArrayValidation/wiki/Properties#boolean)
+ * [Float / Double](https://github.com/ZimTis/ArrayValidation/wiki/Properties#floatdouble)
+ * [Array](https://github.com/ZimTis/ArrayValidation/wiki/Properties#array)
+* Callable
