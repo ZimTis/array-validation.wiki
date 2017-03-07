@@ -7,6 +7,7 @@ Every property a type can wish for.
 | --- | --- | --- | --- | --- |
 | required | boolean | if set to true, the array must have this value | false | true |
 | nullable | boolean | if set to true, this value can be null | true | true |
+| callable | callable | provides a custom function for extra validation<br>for further information, see callable wiki-page | null | false |
 
 ##String
 
@@ -30,7 +31,7 @@ Every property a type can wish for.
 | max | integer | sets the upper border for the expected integer<br> must be bigger than min | \- | true |
 | oneOf | integer[] | sets excepted values<br> if set, it overrides every type specific property<br>must contain at least one item | \- | true |
 
-####Boolean
+##Boolean
 
 Booleans doesn't need properties.
 
