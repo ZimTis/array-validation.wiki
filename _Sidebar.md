@@ -9,4 +9,4 @@
  * [Boolean](https://github.com/ZimTis/ArrayValidation/wiki/Properties#boolean)
  * [Float / Double](https://github.com/ZimTis/ArrayValidation/wiki/Properties#floatdouble)
  * [Array](https://github.com/ZimTis/ArrayValidation/wiki/Properties#array)
-* Callable
+* [Callable](https://github.com/ZimTis/ArrayValidation/wiki/Callable)
