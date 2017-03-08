@@ -5,9 +5,9 @@ Some examples to showcase the schema file
 ### simple schema
 ``` json
 {
-	"name": {
-		"type": "string"
-	}
+   "name":{
+      "type":"string"
+   }
 }
 ```
 Every key needs a type, to specify the expected type, string is this case.
@@ -25,11 +25,11 @@ Universal Properties can be used for every Type, specific only for ... specific 
 [Here](https://github.com/ZimTis/ArrayValidation/wiki/Properties) a complete list of all properties.
 ``` json
 {
-	"name": {
-		"type": "string",
-                "required": true,
-                "length": 3
-	}
+   "name":{
+      "type":"string",
+      "required":true,
+      "length":3
+   }
 }
 ```
 ``` php
@@ -37,3 +37,41 @@ array('name' => 'Alice'); // this will not validate, because now we expect a str
 array();                  // not valid as well, now the array must have a name key
 array('name' => null);    // is still valid
 ```
+### nested Schema
+You can build a tree of Elements to validate complex structures.
+// create a image
+```json
+{
+   "name":{
+      "type":"string"
+   },
+   "position":{
+      "lat":{
+         "type":"double"
+      },
+      "lng":{
+         "type":"double"
+      }
+   }
+}
+```
+```php
+array('name' => 'Alice',
+      'position' => array('lat' => 52.516269,
+                          'lng' => 13.378205));
+```
+The above array is valid, according to the schema.
+#### limitations
+```json
+{
+   "name":{
+      "type":"string"
+   },
+   "position":{
+      "type":{
+         "type":"double"
+      }
+   }
+}
+```
+In this case, the position will not be a nested schema, since it contains a type-key. The type-key acts as a keyword to notate a KeyValidation
