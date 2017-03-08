@@ -1,5 +1,7 @@
 ## Overview
-The schema-file contains the structure and meta-data necessary to validate an array.
+The schema-file contains the structure and meta-data necessary to validate an array. It is structured as a tree.
+![](http://imgur.com/UfWA0kp.png)
+<br>You can have a simple flat tree containing only key-elements or a complex tree with many nested-elements
 ## Example
 Some examples to showcase the schema file
 ### simple schema
@@ -38,8 +40,9 @@ array();                  // not valid as well, now the array must have a name k
 array('name' => null);    // is still valid
 ```
 ### nested Schema
-You can build a tree of Elements to validate complex structures.
-// create a image
+As seen in the Overview, the schema is a tree structure. Here a more specific tree.
+![asdasdasd](http://imgur.com/L69C3o2.png)<br>
+The schmema-file of the above tree
 ```json
 {
    "name":{
@@ -55,12 +58,12 @@ You can build a tree of Elements to validate complex structures.
    }
 }
 ```
+And finally a valid array, according to the above schema.
 ```php
 array('name' => 'Alice',
       'position' => array('lat' => 52.516269,
                           'lng' => 13.378205));
 ```
-The above array is valid, according to the schema.
 #### limitations
 ```json
 {
@@ -74,4 +77,4 @@ The above array is valid, according to the schema.
    }
 }
 ```
-In this case, the position will not be a nested schema, since it contains a type-key. The type-key acts as a keyword to notate a KeyValidation
+In this case, position will not be a nested schema, since it contains a type-key. The type-key acts as a keyword to notate a key-element.
