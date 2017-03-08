@@ -2,6 +2,7 @@
 * [Installation](https://github.com/ZimTis/ArrayValidation/wiki/Installation)
  * [Composer](https://github.com/ZimTis/ArrayValidation/wiki/Installation#composer)
 * [Configuration](https://github.com/ZimTis/ArrayValidation/wiki/Configuration)
+* [Schema-File](https://github.com/ZimTis/ArrayValidation/wiki/Schema-File)
 * [Properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties)
  * [universal properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties#universal-properties)
  * [String](https://github.com/ZimTis/ArrayValidation/wiki/Properties#string)
