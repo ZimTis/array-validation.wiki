@@ -7,7 +7,7 @@ Every property a type can wish for.
 | --- | --- | --- | --- | --- |
 | required | boolean | if set to true, the array must have this value | false | true |
 | nullable | boolean | if set to true, this value can be null | true | true |
-| callable | callable | provides a custom function for extra validation<br>for further information, see [callable](https://github.com/ZimTis/ArrayValidation/wiki/Callable) wiki-page | null | false |
+| callable | callable | provides a custom function for extra validation<br>for further information, see [callable](https://github.com/ZimTis/ArrayValidation/wiki/Callable) wiki-page | null | true |
 
 ##String
 
