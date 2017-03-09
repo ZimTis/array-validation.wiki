@@ -5,6 +5,7 @@
 * [Schema-File](https://github.com/ZimTis/ArrayValidation/wiki/Schema-File)
  * [simple schema](https://github.com/ZimTis/ArrayValidation/wiki/Schema-File#simple-schema)
  * [specify the schema](https://github.com/ZimTis/ArrayValidation/wiki/Schema-File#specify-the-schema)
+* [Types](https://github.com/ZimTis/ArrayValidation/wiki/Types)
 * [Properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties)
  * [universal properties](https://github.com/ZimTis/ArrayValidation/wiki/Properties#universal-properties)
  * [String](https://github.com/ZimTis/ArrayValidation/wiki/Properties#string)
