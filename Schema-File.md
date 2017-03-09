@@ -20,7 +20,7 @@ array('name' => true);    // this will not validate against the above schema, si
 array('name' => null);    // is also valid
 array();                  // is valid as well
 ```
-The last 2 arrays are valid, because by default a key can be null and is not required. However you can change the behavior. 
+The last 2 arrays are valid, because by default a key can be null and is not required. However you can change this behavior. 
 ### specify the schema
 You can further specify the expected value by using properties. There a 2 kinds of properties. Universal and specific properties.
 Universal Properties can be used for every Type, specific only for ... specific ... types ^^'.<br>
