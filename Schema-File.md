@@ -12,7 +12,7 @@ Some examples to showcase the schema file
    }
 }
 ```
-Every key needs a type, to specify the expected type, string is this case.
+Every key needs a type, to specify the expected type, string in this case.
 With this schema you expect an array with a key of 'name' and a string value.
 ```php
 array('name' => 'Alice'); // this will validate against the above schema
